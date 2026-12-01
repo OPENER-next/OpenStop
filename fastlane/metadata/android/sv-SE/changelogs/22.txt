@@ -1,0 +1,13 @@
+Allmänt:
+- Aktivera Applänkar och Universallänkar
+UI/UX:
+- Förbättra inläsning genom att minska cellstorleken för stoppområdet
+- Lägg till en kombinerad kartdrag för gång- och cykelövergångar
+- Separera gångvägar till flera kartdrag
+- Uppdatera inmatningsstil för varaktigheter
+- Skapa en stoppurliknande inmatning för varaktigheter (endast sekunder)
+Frågor:
+- Åtgärda duplicerade röstutmatningsfrågor
+- Uppdatera villkor för frågor om yttyper
+- Lokalisering:
+- Uppdatera befintliga lokaliseringar
