@@ -1,9 +1,9 @@
 {
   "platformHeightName": "Altezza banchina",
-  "platformNarrowsDescription": "",
+  "platformNarrowsDescription": "Le pareti dei rifugi o la colonna spesso creano strettoie. Questo valore è importante, tra l'altro, in modo che gli utenti di sedia a rotelle sappiano se possono raggiungere l'intera piattaforma.",
   "IFOPTStopText": "Qual è la IFOPT per questa piattaforma?",
   "IFOPTStopAreaText": "Qual è l’IFOPT per tutto lo stop?",
-  "platformHeightText": "",
+  "platformHeightText": "Qual è la differenza di altezza tra la piattaforma e la strada al bordo superiore della rotaia?",
   "IFOPTStopAreaDescription": "IFOPT è un codice univoco per area di stop.",
   "IFOPTStopName": "Piattaforma IFOPT",
   "IFOPTStopDescription": "IFOPT è un codice univoco per le piattaforme",
@@ -12,7 +12,7 @@
   "platformNarrowsText": "Qual è la larghezza della parte più stretta della piattaforma?",
   "platformHeightPlaceholder": "Altezza piattaforma",
   "unitCentimeter": "centimetro",
-  "platformHeightDescription": "",
+  "platformHeightDescription": "Se questa altezza varia all'interno di una piattaforma, il valore tipico per il punto di ingresso abituale per gli utenti di sedia a rotelle dovrebbe essere determinato.",
   "IFOPTPlaceholder": "IFOPT",
   "platformNarrowsName": "Restringere la larghezza"
 }

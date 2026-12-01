@@ -1,0 +1,2 @@
+Generale:
+- Rende F-Droid riproducibile ...di nuovo.
