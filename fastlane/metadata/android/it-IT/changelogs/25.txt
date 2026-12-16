@@ -1,0 +1,7 @@
+Generale:
+- Richieste più veloci per le aree di sosta
+(Overpass non è più utilizzato per generare aree di sosta, invece delle aree di sosta precomputate sono caricate e memorizzate nella cache)
+UI/UX:
+- Migliorati i temi ad alto contrasto secondo WCAG-AAA
+Localizzazione:
+- Aggiornamento delle traduzioni

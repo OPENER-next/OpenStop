@@ -1,0 +1,2 @@
+Geral:
+- Tornar a compilação do F-Droid reproduzível... de novo.

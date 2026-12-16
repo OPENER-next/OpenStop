@@ -1,0 +1,2 @@
+Allmänt:
+- Gör F-Droid-bygg reproducerbara ...igen.

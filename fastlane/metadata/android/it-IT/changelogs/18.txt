@@ -1,0 +1,14 @@
+Localizzazione:
+- Traduzione possibile su Weblate
+- Traduzioni (in parte) disponibili in 10 lingue
+UI/UX:
+- Sostituito l'indicatore di caricamento
+- Corretta spaziatura per i nomi lunghi
+- Aggiunto visualizzatore per info immagini
+Domande:
+- Aggiungi il segnale del tram
+- Corrette domande per gli attraversamenti (circa pittogrammi, isole, segnali)
+- Non chiedere "crossing:whistle" sulle traversate del tram
+Varie:
+- Chiarificata la licenza GPLv3+
+- Correzioni di bug e correzioni di ortografia

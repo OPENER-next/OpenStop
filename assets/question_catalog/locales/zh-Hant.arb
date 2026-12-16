@@ -335,5 +335,8 @@
   "stairsTactilePavingBothOption": "兩端皆有",
   "handrailTactileWritingText": "扶手上是否設有觸覺圖形標示？",
   "crossingMarkingsNoneOption": "沒有",
-  "elevatorAnnouncementsText": "昇降機會廣播當前所在樓層嗎？"
+  "elevatorAnnouncementsText": "昇降機會廣播當前所在樓層嗎？",
+  "stopPhotoName": "照片",
+  "stopPhotoText": "請為此站或月台拍攝一張或多張照片。",
+  "stopPhotoDescription": "照片有助於他人評估無障礙設施。請上傳該站及其無障礙設施的照片。選取的照片將上傳至 Panoramax，並附加至此 OSM 元素。"
 }
