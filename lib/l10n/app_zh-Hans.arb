@@ -109,7 +109,7 @@
   "queryMessageTooManyRequestsError": "向服务器发送了过多请求。",
   "queryMessageConnectionTimeoutError": "错误：服务器查询超时。",
   "queryMessageReceiveTimeoutError": "错误：接收数据超时。",
-  "queryMessageUnknownError": "未知错误。",
+  "unknownError": "未知错误。",
   "questionnaireSummaryDedicatedMessage": "感谢{userName}作答。\n请在上传前检查他们。",
   "@questionnaireSummaryDedicatedMessage": {
     "placeholders": {

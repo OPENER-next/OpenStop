@@ -95,8 +95,8 @@
   "@queryMessageReceiveTimeoutError": {},
   "queryMessageUnknownServerCommunicationError": "Невядомая памылка падчас сувязі з серверам.",
   "@queryMessageUnknownServerCommunicationError": {},
-  "queryMessageUnknownError": "Невядомая памылка.",
-  "@queryMessageUnknownError": {},
+  "unknownError": "Невядомая памылка.",
+  "@unknownError": {},
   "questionnaireSummaryDedicatedMessage": "Дзякуй {userName} за вашыя адказы.\nПраверце іх перад загрузкай.",
   "@questionnaireSummaryDedicatedMessage": {
     "placeholders": {

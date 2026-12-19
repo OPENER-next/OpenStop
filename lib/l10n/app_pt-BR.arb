@@ -252,8 +252,8 @@
   },
   "uploadMessageUnknownConnectionError": "Erro desconhecido durante a transmissão.",
   "@uploadMessageUnknownConnectionError": {},
-  "queryMessageUnknownError": "Erro desconhecido.",
-  "@queryMessageUnknownError": {},
+  "unknownError": "Erro desconhecido.",
+  "@unknownError": {},
   "changesetWithStopNameText": "Adicionados detalhes a {elements} na área de parada {stopArea}.",
   "@changesetWithStopNameText": {
     "placeholders": {

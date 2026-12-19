@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:geolocator/geolocator.dart';
 
 import '/l10n/app_localizations.g.dart';
 import '/models/answer.dart';
@@ -74,6 +75,12 @@ class PhotoInput extends QuestionInputWidget<PhotoAnswerDefinition, PhotoAnswer>
         return unawaited(photo.deleteFromDisk());
       }
       _addPhoto(photo);
+    } on LocationServiceDisabledException {
+      _showError(context, locale.locationServiceDisabledError);
+    } on PermissionDeniedException {
+      _showError(context, locale.locationPermissionDeniedError);
+    } on TimeoutException {
+      _showError(context, locale.locationTimeoutError);
     } catch (_) {
       _showError(context, locale.photoCaptureError);
     }
@@ -100,7 +107,7 @@ class PhotoInput extends QuestionInputWidget<PhotoAnswerDefinition, PhotoAnswer>
     } on UnsupportedFileTypeException {
       _showError(context, locale.photoUnsupportedFileTypeError);
     } catch (_) {
-      _showError(context, locale.photoCaptureError);
+      _showError(context, locale.unknownError);
     }
   }
 

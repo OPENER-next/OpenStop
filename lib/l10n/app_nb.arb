@@ -72,7 +72,7 @@
   "mapFeatureLuggageTransport": "Baggasjetransport",
   "mapFeatureInformationTerminal": "Infoterminal",
   "mapFeatureRailroadCrossing": "Togovergang",
-  "queryMessageUnknownError": "Ukjent feil.",
+  "unknownError": "Ukjent feil.",
   "onboardingAnsweringTitle": "Nå er det din tur",
   "onboardingAnsweringButton": "OK, skjønner",
   "privacyPolicyTitle": "Personvernspraksis",
