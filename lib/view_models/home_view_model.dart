@@ -645,7 +645,7 @@ class HomeViewModel extends ViewModel
       }
     } catch (e) {
       debugPrint(e.toString());
-      notifyUser(Notification(appLocale.queryMessageUnknownError));
+      notifyUser(Notification(appLocale.unknownError));
     }
   }
 

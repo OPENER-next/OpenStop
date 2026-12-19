@@ -89,7 +89,7 @@
   "queryMessageConnectionTimeoutError": "Erro: a consulta ao servidor expirou.",
   "queryMessageReceiveTimeoutError": "Erro: o tempo limite de recebimento de dados foi ultrapassado.",
   "queryMessageUnknownServerCommunicationError": "Erro desconhecido durante a comunicação do servidor.",
-  "queryMessageUnknownError": "Erro desconhecido.",
+  "unknownError": "Erro desconhecido.",
   "back": "Anterior",
   "next": "Seguinte",
   "cancel": "Cancelar",

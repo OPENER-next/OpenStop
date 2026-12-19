@@ -88,7 +88,7 @@
   "queryMessageServerUnavailableError": "Serwer niedostępny lub przeciążony. Spróbuj ponownie.",
   "queryMessageTooManyRequestsError": "Zbyt dużo zapytań do serwera.",
   "queryMessageUnknownServerCommunicationError": "Nieznany błąd podczas komunikacji z serwerem.",
-  "queryMessageUnknownError": "Nieznany błąd.",
+  "unknownError": "Nieznany błąd.",
   "questionnaireSummaryDedicatedMessage": "Dziękujemy za twoje zmiany.\nProsze sprawdź je przed wysłaniem.",
   "@questionnaireSummaryDedicatedMessage": {
     "placeholders": {

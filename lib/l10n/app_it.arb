@@ -63,7 +63,7 @@
   "queryMessageConnectionTimeoutError": "Errore: il server ha impiegato troppo tempo per rispondere.",
   "queryMessageReceiveTimeoutError": "Errore: troppo tempo per ricevere i dati.",
   "queryMessageUnknownServerCommunicationError": "Errore sconosciuto durante la comunicazione col server.",
-  "queryMessageUnknownError": "Errore sconosciuto.",
+  "unknownError": "Errore sconosciuto.",
   "next": "Successiva",
   "cancel": "Annulla",
   "confirm": "Conferma",

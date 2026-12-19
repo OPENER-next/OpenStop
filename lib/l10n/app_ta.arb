@@ -142,7 +142,7 @@
   "queryMessageConnectionTimeoutError": "பிழை: சேவையக வினவல் நேரம் முடிந்தது.",
   "queryMessageReceiveTimeoutError": "பிழை: தரவைப் பெறுவது நேரம் முடிந்தது.",
   "queryMessageUnknownServerCommunicationError": "சேவையக தகவல்தொடர்பு போது தெரியாத பிழை.",
-  "queryMessageUnknownError": "தெரியாத பிழை.",
+  "unknownError": "தெரியாத பிழை.",
   "questionnaireSummaryUndedicatedMessage": "உங்கள் பதில்களுக்கு நன்றி.\n பதிவேற்றுவதற்கு முன் அவற்றை சரிபார்க்கவும்.",
   "next": "அடுத்தது",
   "cancel": "ரத்துசெய்",

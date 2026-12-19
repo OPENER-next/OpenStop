@@ -274,7 +274,7 @@
   "mapFeatureCycleBarrier": "",
   "mapFeatureStationMap": "",
   "mapFeatureInformationPoint": "",
-  "queryMessageUnknownError": "",
+  "unknownError": "",
   "aboutStatisticLabel": "آمار",
   "semanticsUploadQuestionsButton": "",
   "changesetCommentMessage": "",

@@ -102,7 +102,7 @@
   "queryMessageConnectionTimeoutError": "ຂໍ້ຜິດພາດ: ໝົດເວລາການສອບຖາມເຊີເວີ.",
   "queryMessageReceiveTimeoutError": "ຂໍ້ຜິດພາດ: ໝົດເວລາການຮັບຂໍ້ມູນ.",
   "queryMessageUnknownServerCommunicationError": "ເກີດຂໍ້ຜິດພາດທີ່ບໍ່ຮູ້ຈັກໃນລະຫວ່າງການສື່ສານກັບເຊີເວີ.",
-  "queryMessageUnknownError": "ເກີດຂໍ້ຜິດພາດທີ່ບໍ່ຮູ້ຈັກ.",
+  "unknownError": "ເກີດຂໍ້ຜິດພາດທີ່ບໍ່ຮູ້ຈັກ.",
   "questionnaireSummaryDedicatedMessage": "ຂອບໃຈ {userName} ສຳລັບຄຳຕອບຂອງທ່ານ.\nກະລຸນາກວດສອບຄືນກ່ອນການອັບໂຫຼດ.",
   "@questionnaireSummaryDedicatedMessage": {
     "placeholders": {

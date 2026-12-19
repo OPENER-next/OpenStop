@@ -50,7 +50,7 @@
     }
   },
   "queryMessageTooManyRequestsError": "Слишком много запросов к серверу.",
-  "queryMessageUnknownError": "Неизвестная ошибка.",
+  "unknownError": "Неизвестная ошибка.",
   "numberInputFallbackName": "Значение",
   "@numberInputFallbackName": {
     "description": "Fallback value for nameString in numberInputValidationErrorMax"

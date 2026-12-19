@@ -55,7 +55,7 @@
   "queryMessageConnectionTimeoutError": "Chyba: Vypršel časový limit dotazu serveru.",
   "queryMessageReceiveTimeoutError": "Chyba: Časový limit příjmu dat vypršel.",
   "queryMessageUnknownServerCommunicationError": "Neznámá chyba během komunikace se serverem.",
-  "queryMessageUnknownError": "Neznámá chyba.",
+  "unknownError": "Neznámá chyba.",
   "questionnaireSummaryUndedicatedMessage": "Děkuji za vaše odpovědi.\nPřed nahráním je prosím ověřte.",
   "back": "Zpět",
   "next": "Další",
